@@ -10,7 +10,7 @@ psycopg2-binary==2.9.11
 gunicorn==23.0.0
 whitenoise==6.11.0
 
-# --- AI / ML prediction module (apps.ai, ported from smart_iaq_system) ---
+# --- AI / ML prediction module ---
 numpy==2.2.6
 pandas==2.2.3
 scikit-learn==1.6.1
